@@ -28,7 +28,14 @@ fun TopicDetailScreen(topicId: Int, onBack: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(topic?.let { "Bài ${it.id}" } ?: "Không tìm thấy") },
+                title = {
+                    val text = when {
+                        topic == null -> "Không tìm thấy"
+                        topic.isMiniProject -> "Dự án"
+                        else -> "Bài ${topic.id}"
+                    }
+                    Text(text)
+                },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Quay lại")

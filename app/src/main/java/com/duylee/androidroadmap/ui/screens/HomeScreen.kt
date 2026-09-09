@@ -115,7 +115,8 @@ private fun TopicRow(
                     .weight(1f)
                     .padding(end = 8.dp)
             ) {
-                Text(text = "Bài ${topic.id}: ${topic.title}", fontWeight = FontWeight.SemiBold)
+                val label = if (topic.isMiniProject) "🎯 ${topic.title}" else "Bài ${topic.id}: ${topic.title}"
+                Text(text = label, fontWeight = FontWeight.SemiBold)
                 Text(text = topic.summary)
             }
             Checkbox(checked = isDone, onCheckedChange = { onToggleDone() })

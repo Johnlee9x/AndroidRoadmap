@@ -35,6 +35,7 @@ Cách dùng project này:
 | 13 | Tải ảnh với Coil | Bài tập |
 | 14 | Material Design 3 & Theming | Bài tập (theme đã dựng sẵn, hãy tuỳ biến) |
 | 15 | Runtime Permissions | Bài tập |
+| 🎯 | **Mini-project: App Ghi chú** — ráp Bài 5, 6, 8-10, 12 thành 1 app hoàn chỉnh | Checkpoint |
 
 ## Nâng cao
 
@@ -50,6 +51,7 @@ Cách dùng project này:
 | 23 | Performance & Memory Profiling | Bài tập |
 | 24 | CI/CD & Publishing | Bài tập |
 | 25 | Bảo mật ứng dụng (Keystore, R8, mã hoá) | Bài tập |
+| 🎯 | **Mini-project: App Weather** — ráp Bài 11, 13, 16-18, 20, 25 thành 1 app hoàn chỉnh, có kiến trúc + test | Checkpoint |
 
 ## Gợi ý lộ trình học
 
@@ -58,5 +60,6 @@ Cách dùng project này:
 - Sau mỗi bài Trung cấp/Nâng cao cần thư viện mới, hãy đọc kỹ trang tài liệu chính thức
   của thư viện đó (developer.android.com) trước khi code, thay vì chỉ copy.
 - Khi hoàn thành một bài, quay lại `HomeScreen` và tick vào ô hoàn thành để theo dõi tiến độ.
-- Cân nhắc tự đặt thêm bài tập nhỏ (mini-project) sau mỗi nhóm 5 bài để ôn tập, ví dụ:
-  làm app "Ghi chú" sau nhóm Trung cấp, làm app "Weather" hoàn chỉnh sau nhóm Nâng cao.
+- Đừng bỏ qua 2 mini-project 🎯 trong bảng trên (App Ghi chú, App Weather) — đây là chỗ kiểm tra
+  bạn có thực sự ráp được các bài rời rạc thành 1 app hoàn chỉnh hay không, không chỉ hiểu từng
+  phần riêng lẻ. Không tick hoàn thành nếu thiếu bất kỳ yêu cầu nào ghi trong phần "Nhiệm vụ".

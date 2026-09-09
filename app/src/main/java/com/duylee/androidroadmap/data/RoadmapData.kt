@@ -147,6 +147,26 @@ val roadmapTopics: List<RoadmapTopic> = listOf(
         hints = listOf("ActivityResultContracts.RequestPermission", "ContextCompat.checkSelfPermission")
     ),
     RoadmapTopic(
+        id = 100,
+        level = TRUNG_CAP,
+        title = "Mini-project: App Ghi chú",
+        summary = "Ráp toàn bộ Cơ bản + Trung cấp thành 1 app hoàn chỉnh, không phải demo rời rạc.",
+        task = "Tạo package `project.notes`. Yêu cầu: danh sách ghi chú lưu bằng Room " +
+            "(Bài 10), thêm/sửa/xoá ghi chú qua TextField + Button (Bài 5), điều hướng " +
+            "giữa màn hình danh sách và màn hình chi tiết bằng Navigation (Bài 6), state " +
+            "quản lý qua ViewModel + StateFlow (Bài 8-9), và 1 nút bật/tắt dark mode lưu " +
+            "bằng DataStore (Bài 12) để giữ lựa chọn qua các lần mở app. " +
+            "Không tick hoàn thành nếu thiếu 1 trong 5 phần trên.",
+        hints = listOf(
+            "Room + DAO trả về Flow<List<Note>>",
+            "ViewModel expose StateFlow<List<Note>>",
+            "NavHost 2 route: list -> detail/{noteId}",
+            "DataStore lưu Boolean isDarkMode",
+            "Đừng để UI gọi thẳng Room/DataStore, luôn qua ViewModel"
+        ),
+        isMiniProject = true
+    ),
+    RoadmapTopic(
         id = 16,
         level = NANG_CAO,
         title = "Dependency Injection với Hilt",
@@ -234,5 +254,26 @@ val roadmapTopics: List<RoadmapTopic> = listOf(
         task = "Bật isMinifyEnabled = true cho bản release, thử dùng EncryptedSharedPreferences " +
             "để lưu 1 token giả lập.",
         hints = listOf("androidx.security:security-crypto", "signingConfigs", "R8 shrinking")
+    ),
+    RoadmapTopic(
+        id = 200,
+        level = NANG_CAO,
+        title = "Mini-project: App Weather",
+        summary = "Ráp toàn bộ Nâng cao thành 1 app hoàn chỉnh, có kiến trúc rõ ràng và test.",
+        task = "Tạo package `project.weather`. Yêu cầu: gọi API thời tiết thật qua Retrofit " +
+            "(Bài 11), hiển thị icon thời tiết bằng Coil (Bài 13), toàn bộ dependency " +
+            "(Repository, ApiService) inject bằng Hilt (Bài 16), tổ chức theo Clean " +
+            "Architecture 3 tầng data/domain/presentation (Bài 17), dùng WorkManager để " +
+            "tự làm mới dữ liệu định kỳ (Bài 18), viết ít nhất 1 Unit Test cho ViewModel " +
+            "và 1 UI Test cho màn hình chính (Bài 20), và build bản release có bật R8 " +
+            "(Bài 25). Không tick hoàn thành nếu thiếu kiến trúc 3 tầng hoặc chưa có test.",
+        hints = listOf(
+            "domain/UseCase không phụ thuộc Android SDK",
+            "data/Repository implement domain/RepositoryInterface",
+            "@HiltViewModel + @Inject constructor cho Repository",
+            "CoroutineWorker gọi lại use case, không gọi thẳng API",
+            "MockK/fake Repository khi test ViewModel, không gọi API thật trong test"
+        ),
+        isMiniProject = true
     )
 )

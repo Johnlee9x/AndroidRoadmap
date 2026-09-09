@@ -18,5 +18,10 @@ data class RoadmapTopic(
     val summary: String,
     val task: String,
     val hints: List<String>,
-    val demoRoute: String? = null
+    val demoRoute: String? = null,
+    /**
+     * true nếu đây là mini-project tổng hợp (ráp nhiều bài trước đó thành 1 app hoàn chỉnh),
+     * không phải một bài học đơn lẻ. Hiển thị khác biệt trên HomeScreen.
+     */
+    val isMiniProject: Boolean = false
 )
